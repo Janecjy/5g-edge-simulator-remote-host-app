@@ -1,0 +1,4 @@
+To run the client
+
+
+./udp_client --ip 7.0.0.2 --port 9999 --packetSize 1024 --intervalMs 8.192 --maxPackets 4294967295
